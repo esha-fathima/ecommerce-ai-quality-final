@@ -1,0 +1,9 @@
+module,risk_score,risk_percentage,risk_level,testing_priority
+Login,0.00017612621640972188,0.02,Low,Routine
+Search,0.07010533046071905,7.01,Low,Routine
+Cart,0.5160230718051501,51.6,Medium,Moderate
+Checkout,0.9995524351507186,99.96,High,Immediate
+Payment,0.9999871781830477,100.0,High,Immediate
+Inventory,0.020632600519379533,2.06,Low,Routine
+Orders,0.9455061537104104,94.55,High,Immediate
+Coupons,0.0010148214772160223,0.1,Low,Routine

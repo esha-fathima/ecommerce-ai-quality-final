@@ -1,0 +1,9 @@
+module,loc,cyclomatic_complexity,code_churn,commits,developers,past_bugs,test_coverage
+Login,450,8,35,18,2,1,88
+Search,620,12,75,32,3,4,72
+Cart,800,15,90,40,3,5,65
+Checkout,1100,22,140,55,4,9,48
+Payment,950,25,160,65,4,12,40
+Inventory,700,14,65,28,2,3,78
+Orders,850,18,105,46,3,7,58
+Coupons,400,10,45,20,2,2,82
